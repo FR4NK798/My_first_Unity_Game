@@ -32,7 +32,7 @@ public class GestionePiano : MonoBehaviour
 
     public void CambiaPiano(int nuovoPiano)
     {
-        if(nuovoPiano != 0 && nuovoPiano != 1)
+        if (nuovoPiano != 0 && nuovoPiano != 1)
         {
             return;
         }

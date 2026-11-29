@@ -16,7 +16,7 @@ public abstract class Personaggio : MonoBehaviour
 
     public StatistichePersonaggio Statistiche
     {
-        get { return statistiche;  }
+        get { return statistiche; }
     }
 
     public bool EVivo

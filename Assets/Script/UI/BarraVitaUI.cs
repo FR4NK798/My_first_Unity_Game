@@ -13,7 +13,7 @@ public class BarraVitaUI : MonoBehaviour
     [SerializeField] private Animator animatoreTesto;
 
     private int vitaPrecedente;
-
+    // private int vitaPrecedente2;
     public void Start()
     {
         vitaPrecedente = statistiche.VitaAttuale;
@@ -22,7 +22,7 @@ public class BarraVitaUI : MonoBehaviour
     }
     private void Update()
     {
-        if(statistiche.VitaAttuale == vitaPrecedente)
+        if (statistiche.VitaAttuale == vitaPrecedente)
         {
             return;
         }
@@ -34,7 +34,7 @@ public class BarraVitaUI : MonoBehaviour
 
     private void AggiornaUI()
     {
-        
+
         float percentualeVita = (float)statistiche.VitaAttuale / statistiche.VitaMassima;
 
         riempimentoVita.fillAmount = percentualeVita;
